@@ -30,19 +30,21 @@ example/
 
 ## Install
 
-The simplest way is to ask your agent, in the project where you want the wiki:
+The simplest way is one command, run in the project where you want the wiki:
+
+```sh
+npx skills@latest add rdemachkovych/agent-wiki
+```
+
+It needs Node.js, and it asks which agents to install for: Claude Code, Codex, Cursor and others.
+
+Or ask your agent:
 
 ```text
 Install the wiki skill from https://github.com/rdemachkovych/agent-wiki (skills/wiki) into this project
 ```
 
-If your agent is connected to [MEGA](https://mega.dev/cards/evidence-ledger-3), this works too:
-
-```text
-Install Evidence Ledger from MEGA (card id: evidence-ledger-3)
-```
-
-Or run one command from the project root:
+Or, without Node, from the project root:
 
 ```sh
 git clone --depth 1 https://github.com/rdemachkovych/agent-wiki /tmp/agent-wiki \
