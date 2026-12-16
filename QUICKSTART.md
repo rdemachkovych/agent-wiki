@@ -13,6 +13,12 @@ ln -s ../../.agents/skills/wiki <project>/.claude/skills/wiki   # Claude Code re
 
 If you only use Claude Code, copying it to `.claude/skills/wiki` is enough.
 
+Or, if your agent is connected to [MEGA](https://mega.dev/cards/evidence-ledger-3), ask it:
+
+```text
+Install Evidence Ledger from MEGA (card id: evidence-ledger-3)
+```
+
 ## 2. New project: keep notes from day one
 
 Give each piece of work (a feature, sprint, incident, migration) its own folder with a `NOTES.md`. Five lines are enough:

@@ -39,6 +39,12 @@ cp -r skills/wiki ~/.claude/skills/wiki          # or <repo>/.claude/skills/wiki
 cp -r skills/wiki <repo>/.agents/skills/wiki
 ```
 
+Or, if your agent is connected to [MEGA](https://mega.dev/cards/evidence-ledger-3), ask it:
+
+```text
+Install Evidence Ledger from MEGA (card id: evidence-ledger-3)
+```
+
 The repo you use it in needs one folder per piece of work (a lesson, project, incident, sprint), each with a `NOTES.md`. Settings live in the frontmatter of `wiki/index.md`, next to `okf_version`, so the agent and the lint read the same values:
 
 ```yaml
