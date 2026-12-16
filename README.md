@@ -30,20 +30,26 @@ example/
 
 ## Install
 
-Copy or link `skills/wiki/` into the skills folder your agent reads:
+The simplest way is to ask your agent, in the project where you want the wiki:
 
-```sh
-# Claude Code
-cp -r skills/wiki ~/.claude/skills/wiki          # or <repo>/.claude/skills/wiki
-# Codex and other AGENTS.md harnesses
-cp -r skills/wiki <repo>/.agents/skills/wiki
+```text
+Install the wiki skill from https://github.com/rdemachkovych/agent-wiki (skills/wiki) into this project
 ```
 
-Or, if your agent is connected to [MEGA](https://mega.dev/cards/evidence-ledger-3), ask it:
+If your agent is connected to [MEGA](https://mega.dev/cards/evidence-ledger-3), this works too:
 
 ```text
 Install Evidence Ledger from MEGA (card id: evidence-ledger-3)
 ```
+
+Or run one command from the project root:
+
+```sh
+git clone --depth 1 https://github.com/rdemachkovych/agent-wiki /tmp/agent-wiki \
+  && mkdir -p .claude/skills && cp -r /tmp/agent-wiki/skills/wiki .claude/skills/
+```
+
+Codex and other AGENTS.md harnesses read `.agents/skills/` instead of `.claude/skills/`. To use the skill in every project with Claude Code, copy it to `~/.claude/skills/`.
 
 The repo you use it in needs one folder per piece of work (a lesson, project, incident, sprint), each with a `NOTES.md`. Settings live in the frontmatter of `wiki/index.md`, next to `okf_version`, so the agent and the lint read the same values:
 

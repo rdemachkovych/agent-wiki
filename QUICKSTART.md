@@ -4,6 +4,20 @@ The wiki invents nothing: it compiles what is already written down. So you need 
 
 ## 1. Install the skill (once per project)
 
+The simplest way is to ask your agent, in the project where you want the wiki:
+
+```text
+Install the wiki skill from https://github.com/rdemachkovych/agent-wiki (skills/wiki) into this project
+```
+
+If your agent is connected to [MEGA](https://mega.dev/cards/evidence-ledger-3), this works too:
+
+```text
+Install Evidence Ledger from MEGA (card id: evidence-ledger-3)
+```
+
+Or by hand, so both Claude Code and AGENTS.md harnesses find it:
+
 ```sh
 git clone https://github.com/rdemachkovych/agent-wiki /tmp/agent-wiki
 mkdir -p <project>/.agents/skills <project>/.claude/skills
@@ -12,12 +26,6 @@ ln -s ../../.agents/skills/wiki <project>/.claude/skills/wiki   # Claude Code re
 ```
 
 If you only use Claude Code, copying it to `.claude/skills/wiki` is enough.
-
-Or, if your agent is connected to [MEGA](https://mega.dev/cards/evidence-ledger-3), ask it:
-
-```text
-Install Evidence Ledger from MEGA (card id: evidence-ledger-3)
-```
 
 ## 2. New project: keep notes from day one
 
