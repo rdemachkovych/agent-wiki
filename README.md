@@ -1,5 +1,7 @@
 # agent-wiki
 
+<a href="https://mega.dev/cards/evidence-ledger-3"><img src="assets/evidence-ledger.png" alt="Evidence Ledger card" width="240" align="right"></a>
+
 An agent skill that keeps a small wiki compiled from your own work notes. The agent writes it, you read it. The skill asks the agent to footnote each claim to the notes it came from; the lint checks structure (frontmatter, links, that each page cites a source), not whether a claim matches its source.
 
 It answers three questions:
@@ -16,6 +18,7 @@ New project, or one with no notes yet: start with [QUICKSTART.md](QUICKSTART.md)
 
 ```
 QUICKSTART.md         install, first notes, existing projects
+assets/               card image for the README
 skills/wiki/
   SKILL.md            the skill: layout, rules, compile / ask / check
   scripts/lint.py     mechanical check, Python 3.8+, stdlib only
